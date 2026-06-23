@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+ <html lang="en">
+  <head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Interactive Web Elements</title>
+
+      <link rel="stylesheet" href="style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+     <!-- Start Screen -->
+      <div class="start-screen" id="startScreen">
+       <div class="card">
+        <h1>Quiz Master</h1>
+
+        <p>Test your HTML, CSS & JavaScript knowledge
+         with this interactive quiz.
+        </p>
+
+        <button class="btn" id="startBtn">
+         Start Quiz
+        </button>
+       </div>
+      </div>
+
+     <!-- Quiz -->
+
+      <div class="quiz-container hidden" id="quizContainer">
+       <div class="quiz-card">
+      
+        <div class="quiz-header">
+        
+         <h2 id="questionNumber">Question 1 of 5</h2>
+
+         <span id="score">Score: 0</span>
+
+        </div>
+
+        <!-- Progress Bar -->
+         <div class="progress-bar">
+          <div class="progress" id="progress"></div>
+         </div>
+
+        <!-- Question -->
+         <h3 id="question">Question Text</h3>
+
+        <!-- Options -->
+         <div class="options" id="options"></div>
+
+        <!-- Next Button -->
+         <button id="nextBtn" class="btn">
+          Next Question
+         </button>
+       </div>
+      </div>
+
+     <!-- Result Screen -->
+      <div class="result-screen hidden" id="resultScreen">
+       <div class="card">
+        <h1>🎉 Quiz Completed</h1>
+
+        <h2 id="finalScore">Your Score: 0 / 5</h2>
+
+        <p id="resultMessage">Great Job!</p>
+
+        <button id="restartBtn" class="btn">Restart Quiz</button>
+       </div>
+      </div>
+
+      <script src="script.js"></script>
+      
+    </body>
+  </html>
+
+
